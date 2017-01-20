@@ -2,16 +2,16 @@ TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
 
-
-
 # XXXX-palvelun vaatimusmäärittely
 
-
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
-
+![](http://3.bp.blogspot.com/-rmtg2EXVKdU/UhUHaEFg2lI/AAAAAAAAAmg/U-uufHQ3c6o/s1600/pallokala.jpg)
 
 ### Tiedot
 
 * Nimimerkki
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+
+
+
+
