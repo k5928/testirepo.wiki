@@ -14,7 +14,7 @@
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](#palvelunohjelmiston-arkkitehtuuri)
-* [Testaus ja laadunvarmistus]()
+* [Testaus ja laadunvarmistus](#arkkitehtuuriinteknologiaan-liityv%C3%A4t-vaatimukset)
 * [Lähteet]()
 
 ## Johdatus
