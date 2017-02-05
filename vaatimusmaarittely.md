@@ -15,7 +15,7 @@
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](#palvelunohjelmiston-arkkitehtuuri)
 * [Testaus ja laadunvarmistus](#arkkitehtuuriinteknologiaan-liityv%C3%A4t-vaatimukset)
-* [Lähteet]()
+* [Lähteet](#dokumentit-standardit-ja-l%C3%A4hteet)
 
 ## Johdatus
 
