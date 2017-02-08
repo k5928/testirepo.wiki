@@ -19,24 +19,12 @@
 
 ## Johdatus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Jamkilla on olemassa päätötöitä varten arviointiohjelma, mikä ei toimi aivan halutulla tavalla. Halutaan uusi järjestelmä, mikä palvelee kattavammin, tehokkaammin ja on kaikin puolin nätimmän näköinen.
 
 
 ### Palvelukuvaus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
+Nykyistä järjestelmää halutaa muuttaa niin, että uusi sisältäisi enemmän automatisoidumman ja kattavamman palvelun päättötöiden tekoon ja palautukseen. Ensimmäisessä vaiheessa opiskelija jättää palveluun aihe-ehdotuksen jota voi alkaa työstämään vasta kun aihe on koulutusvastaan toimesta hyväksytty. Hyväksymisen jälkeen työtä käydään läpi opiskelijan ja päättötyön ohjaajan/ohjaajien kanssa. Valmistunut työ lähetetään järjestelmän kautta arviontiin missä työ arvioidaan ennalta määrättyjen speksien mukaisesti. Kun kaikki arvostelijat on antanut työlle arvosanan, on työ valmis opiskelijan näkökulmista.
 
 ### Vaatimusmäärittelytyön tilaaja
 
