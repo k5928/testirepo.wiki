@@ -46,9 +46,10 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sidosryhmät | Muuta
+Sidosryhmät | Rooli
 --- | ---
-[Asiakasprofiili 1](https://github.com/k5928/testirepo/wiki/Asiakasprofiili-1) | Ei osaa
+[
+[Elli Evil](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) | Evilmind
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
