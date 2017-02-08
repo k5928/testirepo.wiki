@@ -49,6 +49,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 Sidosryhmät | Rooli
 --- | ---
 [Ville Valmistuja](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja) | Opiskelija
+[Tapio Tutor](https://github.com/k5928/testirepo/wiki/1.2.4-Tapio-Tutor) | Ohjaaja
 [Ville Vihavainen](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) | Koulutusvastaava
 [Elli Evil](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) | Evilmind
 
