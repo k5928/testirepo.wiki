@@ -50,7 +50,7 @@ Sidosryhmät | Rooli
 --- | ---
 [Ville Valmistuja](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja) | Opiskelija
 [Tapio Tutor](https://github.com/k5928/testirepo/wiki/1.2.4-Tapio-Tutor) | Tilaaja
-[Olli Opettaja](https://github.com/k5928/testirepo/wiki/1.2.7-Tapio-Tutor) | Ohjaaja 1
+[Olli Opettaja](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja) | Ohjaaja 1
 [Ville Vihavainen](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) | Koulutusvastaava
 [Elli Evil](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) | Evilmind
 
