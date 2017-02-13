@@ -28,21 +28,18 @@ Nykyistä järjestelmää halutaa muuttaa niin, että uusi sisältäisi enemmän
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Narsu ja Paavo
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Antti Hakala
+K5928
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Tilaajan asiakastarina
+
+Tapio Tutori on työn tilaaja, jota voisi kuvitella myös Karo Sahariseksikin. Hän on antanut opiskelijalle toimeksiannon arviointiohjelman parantamisesta. Hän pitää aloituspalaverin oppilaan ja ohjaavan opettajan kanssa. Työn tilaaja saa valmiin tuotteen, pistää tarvittaessa fyffet opiskelijan tilille ja antaa arvion insinöörityöstä.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
