@@ -51,18 +51,13 @@ Sidosryhmät | Rooli
 [Eppu Kakkosopettaja]()|Ohjaaja 2
 [Ville Vihavainen](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) | Koulutusvastaava
 [Elli Evil](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) | Evilmind
+[Matti Opiskelija]() | Opiskelijakollega
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jättää opinnäytetyön arvioitavaksi ja tekee työlle itsearvioinnin. Työn tilaaja arvioi opinnäytetyön omasta näkökulmasta. Koulun puolesta opinnäytetyön arvioi ohjaaja 1, ja ohjaaja 2. Vertaisarvioinnin tekee opiskelijakollega. Lisäksi yksi vihamielinen henkilö, joka haluaa sabotoida kaikkea.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://github.com/k5928/testirepo/blob/master/Sidosryhm%C3%A4.jpg)
+![](https://github.com/k5928/testirepo/blob/master/Sidosryhmakartta.jpg)
 
 ## Asiakaspolku (Customer Journey)
 
