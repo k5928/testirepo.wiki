@@ -19,13 +19,12 @@
 
 ## Johdatus
 
-Jamkilla on olemassa päätötöitä varten arviointiohjelma, mikä ei toimi aivan halutulla tavalla. Halutaan uusi järjestelmä, mikä palvelee kattavammin, tehokkaammin ja on kaikin puolin nätimmän näköinen.
+Jamkilla on olemassa päätötöitä varten arviointiohjelma, mikä ei toimi aivan halutulla tavalla. Halutaan uusi järjestelmä, mikä palvelee kattavammin, tehokkaammin ja on kaikin puolin nätimmän näköinen. Tässä työssä keskitytään opinnäytetöiden palautusjärjestelmän arviointityökalun parantamiseen.
 
 
 ### Palvelukuvaus
 
-Nykyistä järjestelmää halutaa muuttaa niin, että uusi sisältäisi enemmän automatisoidumman ja kattavamman palvelun päättötöiden tekoon ja palautukseen. Ensimmäisessä vaiheessa opiskelija jättää palveluun aihe-ehdotuksen jota voi alkaa työstämään vasta kun aihe on koulutusvastaan toimesta hyväksytty. Hyväksymisen jälkeen työtä käydään läpi opiskelijan ja päättötyön ohjaajan/ohjaajien kanssa. Valmistunut työ lähetetään järjestelmän kautta arviontiin missä työ arvioidaan ennalta määrättyjen speksien mukaisesti. Kun kaikki arvostelijat on antanut työlle arvosanan, on työ valmis opiskelijan näkökulmista.
-
+Nykyistä järjestelmää halutaa muuttaa niin, että uusi sisältäisi enemmän automatisoidumman ja kattavamman palvelun päättötöiden palautukseen ja sen arviointiin. Ensimmäisessä vaiheessa opiskelija jättää palveluun aihe-ehdotuksen jota voi alkaa työstämään vasta kun aihe on koulutusvastaan toimesta hyväksytty. Opinnäytetyölle on oltava ulkopuolinen tilaaja ja  sille on määritelty ohjaaja 1 ja ohjaaja 2. Hyväksymisen jälkeen työ etenee yhdessä opiskelijan ja päättötyön ohjaajan/ohjaajien sekä tilaajan kanssa. Valmistunut opinnäytetyö lähetetään järjestelmän kautta ensin kieliarviointiin mistä puoltavan lausunnon jälkeen se toimitetaan arviontiin ohjaajille, tilaajalle, opiskelijalle itselle sekä vertaisarvioijalle. Kaikki edellä mainitut henkilöt arvioivat opinnäytetyön ennalta määrättyjen speksien mukaisesti. Kun kaikki arvostelijat on antanut työlle arvosanan, opinnäytetyö etenee opinnäytetyöryhmälle lopullista arvosanan määrittelyä varten.
 ### Vaatimusmäärittelytyön tilaaja
 
 Narsu ja Paavo
