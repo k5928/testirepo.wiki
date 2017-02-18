@@ -40,6 +40,8 @@ Tilaajan asiakastarina
 
 Tapio Tutori on työn tilaaja, jota voisi kuvitella myös Karo Sahariseksikin. Hän on antanut opiskelijalle toimeksiannon arviointiohjelman parantamisesta. Hän pitää aloituspalaverin oppilaan ja ohjaavan opettajan kanssa. Työn tilaaja saa valmiin tuotteen, pistää tarvittaessa fyffet opiskelijan tilille ja antaa arvion insinöörityöstä.
 
+[ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
+
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Sidosryhmät | Rooli
@@ -54,6 +56,8 @@ Sidosryhmät | Rooli
 
 Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jättää opinnäytetyön arvioitavaksi ja tekee työlle itsearvioinnin. Työn tilaaja arvioi opinnäytetyön omasta näkökulmasta. Koulun puolesta opinnäytetyön arvioi ohjaaja 1, ja ohjaaja 2. Vertaisarvioinnin tekee opiskelijakollega. Lisäksi yksi vihamielinen henkilö, joka haluaa sabotoida kaikkea.
 
+[ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 ![](https://github.com/k5928/testirepo/blob/d8ec6c6987a2f4ae09a38affced4b73b29a6f105/sidosryhmakartta.jpg)
@@ -64,7 +68,7 @@ Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jätt�
 
 Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arviointityökalu lähettää opiskelijalle itselleen pyynnön tehdä opinnäytetyölle itsearvioinnin. Arviointityökalu opastaa ja auttaa arvioinnin tekemisessä ja muodostaa opiskelijan tekemien valintojen perusteella muodostamaan työstä arvosanan, jonka opiskelija lähettää järjestelmässä eteenpäin lopullisen arvosanan määrittelyä varten.
 
-![]()
+[ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
@@ -116,6 +120,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
+[ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
@@ -126,6 +131,8 @@ sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. N
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+
+[ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ### Suorituskyky? (Performance)
 
@@ -208,7 +215,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
-
+[ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ## Julkaisun suunnitelma
 
