@@ -57,7 +57,7 @@ Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jätt�
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://github.com/k5928/testirepo/blob/master/Sidosryhmakartta.jpg)
+![](https://github.com/k5928/testirepo/blob/d8ec6c6987a2f4ae09a38affced4b73b29a6f105/sidosryhmakartta.jpg)
 
 ## Asiakaspolku (Customer Journey)
 
