@@ -111,7 +111,7 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 * NFR002 Arviointityökalu toimii myös mobiilina
 * NFR003 Kirjautuminen/rekisteröityminen ei ole välttämättömyys
 * NFR004 Opinnäytetyö on ladattavissa pdf-muodossa
-* NFR005 
+* NFR005 Opinnäytetyön arviointityökalun näkökulmat ovat erilaisia kun arvioija on tilaaja, ohjaaja tai opiskelija
 
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
