@@ -44,6 +44,8 @@ Tapio Tutori on työn tilaaja, jota voisi kuvitella myös Karo Sahariseksikin. H
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jättää opinnäytetyön arvioitavaksi ja tekee työlle itsearvioinnin. Työn tilaaja arvioi opinnäytetyön omasta näkökulmasta. Koulun puolesta opinnäytetyön arvioi ohjaaja 1, ja ohjaaja 2. Vertaisarvioinnin tekee opiskelijakollega. Lisäksi yksi vihamielinen henkilö, joka haluaa sabotoida kaikkea.
+
 Sidosryhmät | Rooli
 --- | ---
 Opiskelija 1 | Henkilö joka tekee opinnäytetyön. Tekee opinnäytetyöstä itsearvioinnin
@@ -62,7 +64,7 @@ Evil Mind | Haluaa häiritä arviointiprosessin tekoa.
 * [Elli Evil (EvilMind)](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) 
 * [Matti Opiskelija (Opiskelija 2)]()  
 
-Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jättää opinnäytetyön arvioitavaksi ja tekee työlle itsearvioinnin. Työn tilaaja arvioi opinnäytetyön omasta näkökulmasta. Koulun puolesta opinnäytetyön arvioi ohjaaja 1, ja ohjaaja 2. Vertaisarvioinnin tekee opiskelijakollega. Lisäksi yksi vihamielinen henkilö, joka haluaa sabotoida kaikkea.
+
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
