@@ -46,13 +46,20 @@ Tapio Tutori on työn tilaaja, jota voisi kuvitella myös Karo Sahariseksikin. H
 
 Sidosryhmät | Rooli
 --- | ---
-[Ville Valmistuja](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja) | Opiskelija
-[Tapio Tutor](https://github.com/k5928/testirepo/wiki/1.2.4-Tapio-Tutor) | Tilaaja
-[Olli Opettaja](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja) | Ohjaaja 1
-[Eppu Kakkosopettaja]()|Ohjaaja 2
-[Ville Vihavainen](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) | Koulutusvastaava
-[Elli Evil](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) | Evilmind
-[Matti Opiskelija]() | Opiskelijakollega
+Opiskelija 1 | Henkilö joka tekee opinnäytetyön. Tekee opinnäytetyöstä itsearvioinnin
+Tilaaja | Yrityksen edustaja, jolla on tutkittava aihe, josta opinnäytetyö tehdään. Arvioi työn.
+Ohjaaja 1 | Opinnäytetyölle koulutusvastaavan määrittämä ohjaaja, joka auttaa ja opastaa opiskelijaa opinnäytetyön tekemisessä. Arvioi työn
+Ohjaaja 2 | Arvioi toisena koulun edustajana opinnäytetyön
+Opiskelija 2 | Suorittaa Opiskelija 1:n opinnäytetyölle vertaisarvioinnin
+Evil Mind | Haluaa häiritä arviointiprosessin tekoa.
+
+[Ville Valmistuja (Opiskelija 1](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja)
+[Tapio Tutor (Työn tilaaja](https://github.com/k5928/testirepo/wiki/1.2.4-Tapio-Tutor)
+[Olli Opettaja (Ohjaja 1)](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja) 
+[Eppu Kakkosopettaja (Ohjaaja 2)]()
+[Ville Vihavainen (Koulutusvastaava)](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) 
+[Elli Evil (EvilMind)](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) 
+[Matti Opiskelija (Opiskelija 2)]()  
 
 Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jättää opinnäytetyön arvioitavaksi ja tekee työlle itsearvioinnin. Työn tilaaja arvioi opinnäytetyön omasta näkökulmasta. Koulun puolesta opinnäytetyön arvioi ohjaaja 1, ja ohjaaja 2. Vertaisarvioinnin tekee opiskelijakollega. Lisäksi yksi vihamielinen henkilö, joka haluaa sabotoida kaikkea.
 
