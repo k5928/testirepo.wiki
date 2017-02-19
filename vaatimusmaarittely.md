@@ -73,15 +73,6 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-
-
-* FR001 Järjestelmä lähettää jokaiselle arvioitsijalle uniikin linkin arvioinnin tekemistä varten 
-* FR002 Ainoastaan ohjaaja 1 näkee muiden tekemät arvioinnit
-* FR003 Ohjaaja 1 näkee muiden tekemät arviot vasta kun on tehnyt oman arvionsa 
-
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
@@ -91,15 +82,9 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+* FR001 Järjestelmä lähettää jokaiselle arvioitsijalle uniikin linkin arvioinnin tekemistä varten 
+* FR002 Ainoastaan ohjaaja 1 näkee muiden tekemät arvioinnit
+* FR003 Ohjaaja 1 näkee muiden tekemät arviot vasta kun on tehnyt oman arvionsa  
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
