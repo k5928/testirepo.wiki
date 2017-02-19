@@ -99,32 +99,32 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 * NFR001 Arviointityökalun tulee toimia riippumatta selaimesta
 * NFR002 Arviointityökalu toimii myös mobiilina
-* NFR003 Kirjautumine/rekisteröityminen ei ole välttämättömyys
+* NFR003 Kirjautuminen/rekisteröityminen ei ole välttämättömyys
+* NFR004 Opinnäytetyö on ladattavissa pdf-muodossa
+* NFR005 
 
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ### Suorituskyky? (Performance)
 
-* P001 
-* P002
-
-### Luotettavuus?
-
-* L001
-* L002
+* P001 Järjestelmä toimii sulavasti selaimella
+* P002 Mopo keulii
 
 
 ### Tietoturva?
 
 * T001 Rekisteröityminen vaatii varmenteen
-* T002 
+* T002 Arvioitsijoille lähetettävä linkki on tarpeeksi pitkä ettei muita linkkejä voisi arvata.
 
 ### Käytettävyys
 
 * K001 Palvelu halutaan toimivan sujuvasti verkossa tietokoneella sekä tabletilla.
 * K002 Järjestelmä on ulkoasu on yhtenäinen 
 
+## Ominaisuudet
+
+[ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ## Palvelu MockUp-prototyyppi
 
@@ -163,40 +163,19 @@ Palvelun mockup-prototyyppi on luotu FluidUI-työkalulla, missä näytetään p�
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
 ### Ylläpito (Maintenance)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
 
 
 # Tunnistetut riskit ja testikohteet
@@ -212,11 +191,5 @@ ER-kaavio
 
 *Lähteet*
 
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+
 
