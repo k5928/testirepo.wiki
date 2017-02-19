@@ -91,61 +91,39 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 * FR007 Arvio tulee voida tallettaa ja palata myöhemmin jatkamaan arviontia
 * FR008 Järjestelmään tulee voida rekisteröityä, jolloin omat tehdyt arviot jää itselle nähtäville
 * FR009 Opinnäytetyön voi ladata itselle esim. pdf-muodossa mobiililaitteelle lukemista varten
-* FR010 
+* FR010 Ohjaaja 1 voi määritellä uudelleen opinnäytetyön arvioijat (esim. vertaisarvioijan)
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+* NFR001 Arviointityökalun tulee toimia riippumatta selaimesta
+* NFR002 Arviointityökalu toimii myös mobiilina
+* NFR003 Kirjautumine/rekisteröityminen ei ole välttämättömyys
 
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ### Suorituskyky? (Performance)
 
-Palvelu halutaan toimivan sujuvasti verkossa tietokoneella sekä tabletilla. 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+* P001 
+* P002
 
 ### Luotettavuus?
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+* L001
+* L002
 
 
 ### Tietoturva?
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+* T001 Rekisteröityminen vaatii varmenteen
+* T002 
 
 ### Käytettävyys
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+* K001 Palvelu halutaan toimivan sujuvasti verkossa tietokoneella sekä tabletilla.
+* K002 Järjestelmä on ulkoasu on yhtenäinen 
 
 
 ## Palvelu MockUp-prototyyppi
