@@ -53,6 +53,7 @@ Ohjaaja 2 | Arvioi toisena koulun edustajana opinnäytetyön
 Opiskelija 2 | Suorittaa Opiskelija 1:n opinnäytetyölle vertaisarvioinnin
 Evil Mind | Haluaa häiritä arviointiprosessin tekoa.
 
+### Profiilikuvaukset
 [Ville Valmistuja (Opiskelija 1](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja)
 [Tapio Tutor (Työn tilaaja](https://github.com/k5928/testirepo/wiki/1.2.4-Tapio-Tutor)
 [Olli Opettaja (Ohjaja 1)](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja) 
