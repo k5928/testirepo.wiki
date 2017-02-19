@@ -54,13 +54,13 @@ Opiskelija 2 | Suorittaa Opiskelija 1:n opinnäytetyölle vertaisarvioinnin
 Evil Mind | Haluaa häiritä arviointiprosessin tekoa.
 
 ### Profiilikuvaukset
-[Ville Valmistuja (Opiskelija 1](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja)
-[Tapio Tutor (Työn tilaaja](https://github.com/k5928/testirepo/wiki/1.2.4-Tapio-Tutor)
-[Olli Opettaja (Ohjaja 1)](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja) 
-[Eppu Kakkosopettaja (Ohjaaja 2)]()
-[Ville Vihavainen (Koulutusvastaava)](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) 
-[Elli Evil (EvilMind)](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) 
-[Matti Opiskelija (Opiskelija 2)]()  
+* [Ville Valmistuja (Opiskelija 1](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja)
+* [Tapio Tutor (Työn tilaaja](https://github.com/k5928/testirepo/wiki/1.2.4-Tapio-Tutor)
+* [Olli Opettaja (Ohjaja 1)](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja) 
+* [Eppu Kakkosopettaja (Ohjaaja 2)]()
+* [Ville Vihavainen (Koulutusvastaava)](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) 
+* [Elli Evil (EvilMind)](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) 
+* [Matti Opiskelija (Opiskelija 2)]()  
 
 Sidosryhmiä opinnäytetyön arviointityökalussa on 6+: Opiskelija, joka jättää opinnäytetyön arvioitavaksi ja tekee työlle itsearvioinnin. Työn tilaaja arvioi opinnäytetyön omasta näkökulmasta. Koulun puolesta opinnäytetyön arvioi ohjaaja 1, ja ohjaaja 2. Vertaisarvioinnin tekee opiskelijakollega. Lisäksi yksi vihamielinen henkilö, joka haluaa sabotoida kaikkea.
 
