@@ -1,6 +1,6 @@
-Ohjaaja 1 on hyväksynyt työn valmiiksi ja kielikeskus on tarkastanut työn. Ohjaaja 1 siirtää työn arviointivaiheeseen, jolloin jokainen työn arvioitsija saa sähköpostiinsa linkin järjestelmään arvioinnin tekoa varten.
+Ohjaaja 1 on hyväksynyt työn valmiiksi ja kielikeskus on tarkastanut työn. Ohjaaja 1 siirtää työn arviointivaiheeseen, jolloin opiskelijakollega saa linkin opinnäytetyön vertaisarviointia varten. Opiskelijakollega pääsee linkistä järjestelemään opinnäytetyön lukemista ja arviointia varten
 
-![](https://github.com/k5928/testirepo/blob/master/usecase2.jpg?raw=true)
+![](https://github.com/k5928/testirepo/blob/master/Untitled%20Diagram.jpg?raw=true)
 
 
 ## Laatija.
@@ -10,18 +10,17 @@ Ohjaaja 1 on hyväksynyt työn valmiiksi ja kielikeskus on tarkastanut työn. Oh
 
 ## Käyttäjäroolit
 
-Ohjaaja 1 Lähettää opinnäytetyön arvioitavaksi järjestelmän kautta
+* Opiskelijakollega lukee opinnäytetyön ja arvioi työn järjestelmässä
 
 ##Esitiedot/ehdot
 
-Ohjaaja 1 on kirjautunut omilla tunnuksilla järjestelmään ja tarkastanut opiskelijan jättämän opinnäytetyön viimeisen version. Kielikeskus on antanut puollon kielelliselle ulkoasulle. Järjestelmässä on esitietoina annettuna opinnäytetyökohtaisesti työn arvioitsijat, jotka antavat arvosanan työlle.
+Järjestelmään on etukäteen annettu opiskelijakollegan tiedot, jolloin se osaa lähettää vertaisarviointia varten linkin opiskelijakollegalle. Linkki on henkilökohtainen
 
 ##Käyttötapauksen kuvaus
 
-* 1. Ohjaaja 1 siirtyy opinnäytetyön sivulle
-* 2. Ohjaaja 1 merkitsee työn tarkistetuksi kielikeskuksen puolesta ja siirtää työn arviointivaiheeseen.
-* 3. Järjestelmä lähettää esitietojen perusteella linkit arvioinnin tekijöille.
-
+* 1. Opiskelijakollega vastaanottaa linkin sähköpostiin
+* 2. Opiskelijakollega klikkaa linkkiä ja pääsee lukemaan opinnäytetyötä järjestelmässä
+* 3. Opiskelijakollega arvioi ohjeiden mukaisesti työn järjestelmässä.
 
 ##Poikkeukset
 
@@ -31,11 +30,9 @@ Annettu sähköposti on väärä.
 
 ##Lopputulos
 
-Jokainen opinnäytetyön arvioitsija saa linkin opinnäytetyölle ja pääsee lukemaan sekä tekemään arviointia työlle.
+Opiskelijakollega jättää vertaisarvioinnin työlle.
 
 ##Käyttötiheys 
 
-* n. kerran kuussa, aina kun opinnäytetyö valmistuu arivoitavaksi
+* n. 1-2 kertaa elämässä, riippuen siitä miten suosittu opiskelijakollega on.
 
-
-Muuta Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
