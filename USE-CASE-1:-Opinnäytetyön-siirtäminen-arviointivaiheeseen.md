@@ -1,6 +1,6 @@
 Ohjaaja 1 on hyväksynyt työn valmiiksi ja kielikeskus on tarkastanut työn. Ohjaaja 1 siirtää työn arviointivaiheeseen, jolloin jokainen työn arvioitsija saa sähköpostiinsa linkin järjestelmään arvioinnin tekoa varten.
 
-![](testirepo/usecase2.jpg)
+![](https://github.com/k5928/testirepo/blob/master/usecase2.jpg?raw=true)
 
 
 ## Laatija.
