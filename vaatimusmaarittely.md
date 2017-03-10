@@ -87,7 +87,8 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![](https://github.com/k5928/testirepo/blob/master/usecase2.jpg?raw=true)
+[USE CASE 1]()
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
