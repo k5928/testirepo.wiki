@@ -93,6 +93,10 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 ### Use Case 2
 
+![](https://github.com/k5928/testirepo/blob/master/Untitled%20Diagram.jpg?raw=true)
+
+** [USE CASE 1](https://github.com/k5928/testirepo/wiki/USE-CASE-1:-Opinn%C3%A4ytety%C3%B6n-siirt%C3%A4minen-arviointivaiheeseen)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 * FR001 Järjestelmä lähettää jokaiselle arvioitsijalle uniikin linkin arvioinnin tekemistä varten 
