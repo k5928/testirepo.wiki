@@ -12,27 +12,27 @@ Ohjaaja 1 on hyväksynyt työn valmiiksi ja kielikeskus on tarkastanut työn. Oh
 
 * Opiskelijakollega lukee opinnäytetyön ja arvioi työn järjestelmässä
 
-##Esitiedot/ehdot
+## Esitiedot/ehdot
 
 Järjestelmään on etukäteen annettu opiskelijakollegan tiedot, jolloin se osaa lähettää vertaisarviointia varten linkin opiskelijakollegalle. Linkki on henkilökohtainen
 
-##Käyttötapauksen kuvaus
+## Käyttötapauksen kuvaus
 
 * 1. Opiskelijakollega vastaanottaa linkin sähköpostiin
 * 2. Opiskelijakollega klikkaa linkkiä ja pääsee lukemaan opinnäytetyötä järjestelmässä
 * 3. Opiskelijakollega arvioi ohjeiden mukaisesti työn järjestelmässä.
 
-##Poikkeukset
+## Poikkeukset
 
 * P1
 Annettu sähköposti on väärä.
 
 
-##Lopputulos
+## Lopputulos
 
 Opiskelijakollega jättää vertaisarvioinnin työlle.
 
-##Käyttötiheys 
+## Käyttötiheys 
 
 * n. 1-2 kertaa elämässä, riippuen siitä miten suosittu opiskelijakollega on.
 
