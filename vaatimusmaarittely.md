@@ -103,16 +103,18 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-* FR001 Järjestelmä lähettää jokaiselle arvioitsijalle uniikin linkin arvioinnin tekemistä varten 
-* FR002 Ainoastaan ohjaaja 1 näkee muiden tekemät arvioinnit
-* FR003 Ohjaaja 1 näkee muiden tekemät arviot vasta kun on tehnyt oman arvionsa
-* FR004 Järjestelmä muodostaa keskiarvioisen arvosanan tehtyjen arvioiden perusteella
-* FR005 Arviota tulee voida antaa myös vapaamuotoisena tekstinä
-* FR006 Arviointia tulee voida tehdä samalla kun lukee opinnäytetyötä
-* FR007 Arvio tulee voida tallettaa ja palata myöhemmin jatkamaan arviontia
-* FR008 Järjestelmään tulee voida rekisteröityä, jolloin omat tehdyt arviot jää itselle nähtäville
-* FR009 Opinnäytetyön voi ladata itselle esim. pdf-muodossa mobiililaitteelle lukemista varten
-* FR010 Ohjaaja 1 voi määritellä uudelleen opinnäytetyön arvioijat (esim. vertaisarvioijan)
+FR-Code | Toiminnallinen vaatimus
+--- | ---
+FR001 | Järjestelmä lähettää jokaiselle arvioitsijalle uniikin linkin arvioinnin tekemistä varten 
+FR002 |  Ainoastaan ohjaaja 1 näkee muiden tekemät arvioinnit
+FR003 |  Ohjaaja 1 näkee muiden tekemät arviot vasta kun on tehnyt oman arvionsa
+FR004 |  Järjestelmä muodostaa keskiarvioisen arvosanan tehtyjen arvioiden perusteella
+FR005 |  Arviota tulee voida antaa myös vapaamuotoisena tekstinä
+FR006 |  Arviointia tulee voida tehdä samalla kun lukee opinnäytetyötä
+FR007 |  Arvio tulee voida tallettaa ja palata myöhemmin jatkamaan arviontia
+FR008 |  Järjestelmään tulee voida rekisteröityä, jolloin omat tehdyt arviot jää itselle nähtäville
+FR009 |  Opinnäytetyön voi ladata itselle esim. pdf-muodossa mobiililaitteelle lukemista varten
+FR010 |  Ohjaaja 1 voi määritellä uudelleen opinnäytetyön arvioijat (esim. vertaisarvioijan)
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
