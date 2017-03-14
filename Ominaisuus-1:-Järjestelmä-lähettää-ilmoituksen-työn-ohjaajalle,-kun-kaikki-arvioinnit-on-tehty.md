@@ -12,7 +12,7 @@ Kun jokainen arvioijaksi määritelty henkilö on antanut opinnäytetyölle arvo
 
 
 
-* Kun jokaisen arvioija on antanut arvosanan, järjestelmä lähettää sähköpostin Ohjaaja 1:lle
+* Kun jokaisen arvioija on antanut arvosanan, järjestelmä lähettää sähköpostin [Ohjaaja 1:lle](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja)
 * Ohjaaja 1 saa sähköpostin ja kirjautuessaan järjestelmään, näkee opinnäytetyön arvosanat sekä niiden keskiarvon.
 
 
