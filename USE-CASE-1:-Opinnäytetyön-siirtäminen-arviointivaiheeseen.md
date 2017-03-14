@@ -12,7 +12,7 @@ Ohjaaja 1 on hyväksynyt työn valmiiksi ja kielikeskus on tarkastanut työn. Oh
 
 Ohjaaja 1 Lähettää opinnäytetyön arvioitavaksi järjestelmän kautta
 
-##Esitiedot/ehdot
+## Esitiedot/ehdot
 
 Ohjaaja 1 on kirjautunut omilla tunnuksilla järjestelmään ja tarkastanut opiskelijan jättämän opinnäytetyön viimeisen version. Kielikeskus on antanut puollon kielelliselle ulkoasulle. Järjestelmässä on esitietoina annettuna opinnäytetyökohtaisesti työn arvioitsijat, jotka antavat arvosanan työlle.
 
@@ -29,11 +29,11 @@ Ohjaaja 1 on kirjautunut omilla tunnuksilla järjestelmään ja tarkastanut opis
 Annettu sähköposti on väärä.
 
 
-##Lopputulos
+## Lopputulos
 
 Jokainen opinnäytetyön arvioitsija saa linkin opinnäytetyölle ja pääsee lukemaan sekä tekemään arviointia työlle.
 
-##Käyttötiheys 
+## Käyttötiheys 
 
 * n. kerran kuussa, aina kun opinnäytetyö valmistuu arivoitavaksi
 
