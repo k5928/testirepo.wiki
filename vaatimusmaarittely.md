@@ -122,11 +122,11 @@ FR010 |  Ohjaaja 1 voi määritellä uudelleen opinnäytetyön arvioijat (esim. 
 
 NFR-Code | Ei-toiminnallinen vaatimus
 --- | ---
-* NFR001 | Arviointityökalun tulee toimia riippumatta selaimesta
-* NFR002 | Arviointityökalu toimii myös mobiilina
-* NFR003 | Kirjautuminen/rekisteröityminen ei ole välttämättömyys
-* NFR004 | Opinnäytetyö on ladattavissa pdf-muodossa
-* NFR005 | Opinnäytetyön arviointityökalun näkökulmat ovat erilaisia kun arvioija on tilaaja, ohjaaja tai opiskelija
+NFR001 | Arviointityökalun tulee toimia riippumatta selaimesta
+NFR002 | Arviointityökalu toimii myös mobiilina
+NFR003 | Kirjautuminen/rekisteröityminen ei ole välttämättömyys
+NFR004 | Opinnäytetyö on ladattavissa pdf-muodossa
+NFR005 | Opinnäytetyön arviointityökalun näkökulmat ovat erilaisia kun arvioija on tilaaja, ohjaaja tai opiskelija
 
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
