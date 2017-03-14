@@ -18,9 +18,9 @@ Ohjaaja 1 on kirjautunut omilla tunnuksilla järjestelmään ja tarkastanut opis
 
 ## Käyttötapauksen kuvaus
 
-* 1. Ohjaaja 1 siirtyy opinnäytetyön sivulle
-* 2. Ohjaaja 1 merkitsee työn tarkistetuksi kielikeskuksen puolesta ja siirtää työn arviointivaiheeseen.
-* 3. Järjestelmä lähettää esitietojen perusteella linkit arvioinnin tekijöille.
+1. Ohjaaja 1 siirtyy opinnäytetyön sivulle
+2. Ohjaaja 1 merkitsee työn tarkistetuksi kielikeskuksen puolesta ja siirtää työn arviointivaiheeseen.
+3. Järjestelmä lähettää esitietojen perusteella linkit arvioinnin tekijöille.
 
 
 ## Poikkeukset
