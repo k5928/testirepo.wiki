@@ -80,12 +80,14 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
+## TOUCHPOINT
+
+![](https://github.com/k5928/testirepo/blob/master/Touchpoin.jpg?raw=true)
+
+
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-### TOUCHPOINT
-
-![](https://github.com/k5928/testirepo/blob/master/Touchpoin.jpg?raw=true)
 
 ### [USE CASE 1](https://github.com/k5928/testirepo/wiki/USE-CASE-1:-Opinn%C3%A4ytety%C3%B6n-siirt%C3%A4minen-arviointivaiheeseen)
 
