@@ -120,30 +120,38 @@ FR010 |  Ohjaaja 1 voi määritellä uudelleen opinnäytetyön arvioijat (esim. 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-* NFR001 Arviointityökalun tulee toimia riippumatta selaimesta
-* NFR002 Arviointityökalu toimii myös mobiilina
-* NFR003 Kirjautuminen/rekisteröityminen ei ole välttämättömyys
-* NFR004 Opinnäytetyö on ladattavissa pdf-muodossa
-* NFR005 Opinnäytetyön arviointityökalun näkökulmat ovat erilaisia kun arvioija on tilaaja, ohjaaja tai opiskelija
+NFR-Code | Ei-toiminnallinen vaatimus
+--- | ---
+* NFR001 | Arviointityökalun tulee toimia riippumatta selaimesta
+* NFR002 | Arviointityökalu toimii myös mobiilina
+* NFR003 | Kirjautuminen/rekisteröityminen ei ole välttämättömyys
+* NFR004 | Opinnäytetyö on ladattavissa pdf-muodossa
+* NFR005 | Opinnäytetyön arviointityökalun näkökulmat ovat erilaisia kun arvioija on tilaaja, ohjaaja tai opiskelija
 
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
 ### Suorituskyky? (Performance)
 
-* P001 Järjestelmä toimii sulavasti selaimella
-* P002 Mopo keulii
+P-Code | Suorituskykyvaatimus
+--- | ---
+P001 | Järjestelmä toimii sulavasti selaimella
+P002 | Mopo keulii
 
 
 ### Tietoturva?
 
-* T001 Rekisteröityminen vaatii varmenteen
-* T002 Arvioitsijoille lähetettävä linkki on tarpeeksi pitkä ettei muita linkkejä voisi arvata.
+T-Code | Tietoturvavaatimus
+--- | ---
+T001 | Rekisteröityminen vaatii varmenteen
+T002 | Arvioitsijoille lähetettävä linkki on tarpeeksi pitkä ettei muita linkkejä voisi arvata.
 
 ### Käytettävyys
 
-* K001 Palvelu halutaan toimivan sujuvasti verkossa tietokoneella sekä tabletilla.
-* K002 Järjestelmä on ulkoasu on yhtenäinen 
+K-Code | Käytettävyysvaatimus
+--- | ---
+K001 | Palvelu halutaan toimivan sujuvasti verkossa tietokoneella sekä tabletilla.
+K002 | Järjestelmä on ulkoasu on yhtenäinen 
 
 ## Ominaisuudet
 
