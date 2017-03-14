@@ -18,9 +18,9 @@ Järjestelmään on etukäteen annettu opiskelijakollegan tiedot, jolloin se osa
 
 ## Käyttötapauksen kuvaus
 
-* 1. Opiskelijakollega vastaanottaa linkin sähköpostiin
-* 2. Opiskelijakollega klikkaa linkkiä ja pääsee lukemaan opinnäytetyötä järjestelmässä
-* 3. Opiskelijakollega arvioi ohjeiden mukaisesti työn järjestelmässä.
+1. * Opiskelijakollega vastaanottaa linkin sähköpostiin
+2. * Opiskelijakollega klikkaa linkkiä ja pääsee lukemaan opinnäytetyötä järjestelmässä
+3. * Opiskelijakollega arvioi ohjeiden mukaisesti työn järjestelmässä.
 
 ## Poikkeukset
 
