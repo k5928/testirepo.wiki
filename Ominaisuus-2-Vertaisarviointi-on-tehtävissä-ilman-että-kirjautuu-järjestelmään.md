@@ -10,16 +10,12 @@ Vertaisarvioinnin tekoa varten käyttäjän ei tarvitse kirjautua järjestelmä�
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
 * [Use Case 1](https://github.com/k5928/testirepo/wiki/USE-CASE-2:-Opinn%C3%A4ytety%C3%B6n-vertaisarviointi)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Mahdollisesti vain yhden kerran arvioinnin tekijänä en halua kirjautua järjestelmään.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -28,17 +24,16 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjälle tulee yksilöllinen linkki, josta pääsee lukemaan ja antamaan arvosanan opinnäytetyölle
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Linkin tulee olla tarpeeksi pitkä ja random generoitu, ettei linkistä voi päätellä toista opinnäytetyötä.
+ 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Viestissä tulee olla maininta siitä, ettei rekisteröintiä vaadita
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
@@ -46,15 +41,3 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
-| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
-| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
-
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
