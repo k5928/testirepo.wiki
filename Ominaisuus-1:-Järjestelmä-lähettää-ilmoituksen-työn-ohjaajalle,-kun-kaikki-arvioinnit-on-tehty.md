@@ -1,0 +1,40 @@
+# Ominaisuus 0000001
+
+* Ominaisuuden vastuuhenkilö: Andy McCoy
+* Status Ehdotus
+
+### Kuvaus
+
+Kun jokainen arvioijaksi määritelty henkilö on antanut opinnäytetyölle arvosanan, järjestelmä lähettää kuittauksen sähköpostilla Ohjaajalle, että työ on arvioitu.
+
+
+### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
+
+
+
+* Kun jokaisen arvioija on antanut arvosanan, järjestelmä lähettää sähköpostin Ohjaaja 1:lle
+* Ohjaaja 1 saa sähköpostin ja kirjautuessaan järjestelmään, näkee opinnäytetyön arvosanat sekä niiden keskiarvon.
+
+
+### Mahdolliset käyttäjätarinat (User Storys)
+
+* Ohjaaja 1:n roolissa haluan nähdä arvioiden suulliset kommentit, arvosanan sekä kaikkien arvosanojen keskiarvon.
+* Ohjaaja 1 haluaa myös pystyä tulostamaan arvosanat ja arvostelut
+
+
+
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Ilmoitus lähtee kun jokainen arvosana on annettu
+* Arvosanat on tulostettavissa
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Arvosanat on nähtävissä erikseen sekä keskiarvona
+
+### Ominaisuuteen liittyvät rajaukset
+
+* Ainoastaan Ohjaaja 1 näkee muiden arvostelut ja arvosanat.
+
+
