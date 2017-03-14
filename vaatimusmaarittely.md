@@ -36,9 +36,9 @@ K5928
 
 ## Asiakastarina
 
-Tilaajan asiakastarina
+### Tilaajan asiakastarina
 
-Tapio Tutori on työn tilaaja, jota voisi kuvitella myös Karo Sahariseksikin. Hän on antanut opiskelijalle toimeksiannon arviointiohjelman parantamisesta. Hän pitää aloituspalaverin oppilaan ja ohjaavan opettajan kanssa. Työn tilaaja saa valmiin tuotteen, pistää tarvittaessa fyffet opiskelijan tilille ja antaa arvion insinöörityöstä.
+Tapio Tutori on työn tilaaja. Hän on antanut opiskelijalle toimeksiannon arviointiohjelman parantamisesta. Hän pitää aloituspalaverin oppilaan ja ohjaavan opettajan kanssa. Työn tilaaja saa valmiin tuotteen, pistää tarvittaessa fyffet opiskelijan tilille ja antaa arvion insinöörityöstä.
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
