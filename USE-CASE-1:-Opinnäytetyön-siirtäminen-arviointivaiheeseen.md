@@ -16,14 +16,14 @@ Ohjaaja 1 Lähettää opinnäytetyön arvioitavaksi järjestelmän kautta
 
 Ohjaaja 1 on kirjautunut omilla tunnuksilla järjestelmään ja tarkastanut opiskelijan jättämän opinnäytetyön viimeisen version. Kielikeskus on antanut puollon kielelliselle ulkoasulle. Järjestelmässä on esitietoina annettuna opinnäytetyökohtaisesti työn arvioitsijat, jotka antavat arvosanan työlle.
 
-##Käyttötapauksen kuvaus
+## Käyttötapauksen kuvaus
 
 * 1. Ohjaaja 1 siirtyy opinnäytetyön sivulle
 * 2. Ohjaaja 1 merkitsee työn tarkistetuksi kielikeskuksen puolesta ja siirtää työn arviointivaiheeseen.
 * 3. Järjestelmä lähettää esitietojen perusteella linkit arvioinnin tekijöille.
 
 
-##Poikkeukset
+## Poikkeukset
 
 * P1
 Annettu sähköposti on väärä.
