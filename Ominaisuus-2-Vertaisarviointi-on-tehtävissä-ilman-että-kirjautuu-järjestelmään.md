@@ -19,9 +19,6 @@ Vertaisarvioinnin tekoa varten käyttäjän ei tarvitse kirjautua järjestelmä�
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjälle tulee yksilöllinen linkki, josta pääsee lukemaan ja antamaan arvosanan opinnäytetyölle
