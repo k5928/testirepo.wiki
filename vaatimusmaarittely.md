@@ -33,9 +33,7 @@ K5928
 
 ## Asiakastarina
 
-### Tilaajan asiakastarina
-
-Tapio Tutori on työn tilaaja. Hän on antanut opiskelijalle toimeksiannon arviointiohjelman parantamisesta. Hän pitää aloituspalaverin oppilaan ja ohjaavan opettajan kanssa. Opiskelijan saadessa valmiiksi opinnäytetyön, se tulee työn tilaajalle tarkastettavaksi ja hän antaa siinä arvosanan. Sen lisäksi, että työn tilaaja saa haluamastaan aiheesta selvityksen eli valmiin tuotteen, hän saattaa pistää tarvittaessa fyffeä opiskelijan tilille ja antaa arvion insinöörityöstä joka vaikuttaa oppilaan opinnäytetyön arvosanaan.
+Opiskelija jättää opinnäytetyönsä arvosteltavaksi. Ohjaaja kuittaa opinnäytetyön valmiiksi arvostelua varten, jonka jälkeen jokainen taho, joka arvioi opinnäytetyön, saa henkilökohtaisen ohjeen tarkastaa työ ja antaa sille arvosana. Kun jokainen arvion antanut on kuitannut arvionsa järjestelmä saa ohjaaja ilmoituksen jolloin työlle muodostetaan kokonaisarvosana.
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
