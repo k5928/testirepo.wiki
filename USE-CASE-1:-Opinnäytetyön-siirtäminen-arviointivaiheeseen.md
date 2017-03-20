@@ -37,5 +37,9 @@ Jokainen opinnäytetyön arvioitsija saa linkin opinnäytetyölle ja pääsee lu
 
 * n. kerran kuussa, aina kun opinnäytetyö valmistuu arivoitavaksi
 
+## Testitapaus
+
+[Testitapaus TCID0001](https://github.com/k5928/testirepo/wiki/Testitapaus-1-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-s%C3%A4hk%C3%B6postia)
+
 
 Muuta Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
