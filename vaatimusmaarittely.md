@@ -175,6 +175,12 @@ Palvelun mockup-prototyyppi on luotu FluidUI-työkalulla, missä näytetään p�
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
 
+## Testitapaukset
+
+| TestitapausID | Testitapaus |
+| :-: | :-: |
+| TCID0001 | [Testi 1: Järjestelmä lähettää sähköpostia](https://github.com/k5928/testirepo/wiki/Testitapaus-1-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-s%C3%A4hk%C3%B6postia) 
+
 
 
 
