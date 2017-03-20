@@ -95,6 +95,10 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 ![](https://github.com/k5928/testirepo/blob/master/Untitled%20Diagram.jpg?raw=true)
 
 
+### [USE CASE 3](https://github.com/k5928/testirepo/wiki/USE-CASE-2:-Opinn%C3%A4ytety%C3%B6n-vertaisarviointi)
+![](https://github.com/k5928/testirepo/blob/master/arvostelukuittaus.jpg?raw=true)
+
+
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
