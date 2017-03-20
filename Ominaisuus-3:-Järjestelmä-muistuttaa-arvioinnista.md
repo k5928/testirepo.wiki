@@ -29,4 +29,8 @@ Jos arviointikutsun jälkeen arviointia ei ole tehty kahdessa viikossa, lähetet
 
 * Jos arvostelu on tehty, muistutus ei lähde.
 
+### Testitapaus
+
+[Testitapaus 2 Järjestelmä lähettää muistutuksen Ohjaaja 1:lle, mikäli arvioinnit viivästyvät](https://github.com/k5928/testirepo/wiki/Testitapaus-2-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-muistutuksen-Ohjaaja-1:lle,-mik%C3%A4li-arvioinnit-viiv%C3%A4styv%C3%A4t)
+
 
