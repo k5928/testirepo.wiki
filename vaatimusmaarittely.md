@@ -181,7 +181,7 @@ Palvelun mockup-prototyyppi on luotu FluidUI-työkalulla, missä näytetään p�
 | TestitapausID | Testitapaus |
 | :-: | :-: |
 | TCID0001 | [Testi 1: Järjestelmä lähettää sähköpostia](https://github.com/k5928/testirepo/wiki/Testitapaus-1-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-s%C3%A4hk%C3%B6postia) 
-| TCDID0002 | [Testi 2: Järjestelmä ilmoittaa, mikäli arvioinnit viivästyvät(https://github.com/k5928/testirepo/wiki/Testitapaus-2-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-muistutuksen-Ohjaaja-1:lle,-mik%C3%A4li-arvioinnit-viiv%C3%A4styv%C3%A4t)
+| TCDID0002 | [Testi 2: Järjestelmä ilmoittaa, mikäli arvioinnit viivästyvät](https://github.com/k5928/testirepo/wiki/Testitapaus-2-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-muistutuksen-Ohjaaja-1:lle,-mik%C3%A4li-arvioinnit-viiv%C3%A4styv%C3%A4t)
 
 
 
