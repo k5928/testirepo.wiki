@@ -11,7 +11,7 @@ Ohjaaja 1 merkitsee opinnäytetyön työn valmiiksi jolloin järjestelmä genero
 ## Käyttäjäroolit
 
 * Ohjaaja 1 kuittaa järjestelmässä työn valmiiksi arvioitavaksi
-* Ohjaaja 1, Ohjaaja 2, työn tilaaja, opinnäytetyön tekijä ja vertaisarvioija saa ohjeet arvioinnin tekemiseksi sähköpostitse
+* Ohjaaja 1, Ohjaaja 2, työn tilaaja, [opinnäytetyön tekijä](https://github.com/k5928/testirepo/wiki/1.2.2-Ville-Valmistuja) ja vertaisarvioija saa ohjeet arvioinnin tekemiseksi sähköpostitse
 * Ohjaaja 1 saa tiedon kun kaikki arviot on tehty
 
 ## Esitiedot/ehdot
