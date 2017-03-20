@@ -167,7 +167,7 @@ Palvelun mockup-prototyyppi on luotu FluidUI-työkalulla, missä näytetään p�
 | :-: | :-: | :-: |
 | [Ominaisuus 1 Ilmoitus ohjaajalle kun arvioinnit on tehty](https://github.com/k5928/testirepo/wiki/Ominaisuus-1:-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-ilmoituksen-ty%C3%B6n-ohjaajalle,-kun-kaikki-arvioinnit-on-tehty) | ei korkea | Zäp |
 | [Ominaisuus 2 Arviointi on tehtävissä ilman rekisteröintiä](https://github.com/k5928/testirepo/wiki/Ominaisuus-2-Vertaisarviointi-on-teht%C3%A4viss%C3%A4-ilman-ett%C3%A4-kirjautuu-j%C3%A4rjestelm%C3%A4%C3%A4n) | ei korkea | Däp |
-| [Ominaisuus 3 Järjestelmä muistuttaa arvioinnin teosta] | ei korkea | gäp |
+| [Ominaisuus 3 Järjestelmä muistuttaa arvioinnin teosta](https://github.com/k5928/testirepo/wiki/Ominaisuus-3:-J%C3%A4rjestelm%C3%A4-muistuttaa-arvioinnista) | ei korkea | gäp |
 
 
 [ylös](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittely)
