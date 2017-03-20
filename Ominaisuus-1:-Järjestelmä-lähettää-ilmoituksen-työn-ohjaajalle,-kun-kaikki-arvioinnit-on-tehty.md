@@ -11,7 +11,7 @@ Kun jokainen arvioijaksi määritelty henkilö on antanut opinnäytetyölle arvo
 ### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 
-[USE CASE 1](https://github.com/k5928/testirepo/wiki/USE-CASE-3:-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-kuittauksen-Ohjaaja-1:lle,-kun-kaikki-arviot-on-annettu)
+[USE CASE 3](https://github.com/k5928/testirepo/wiki/USE-CASE-3:-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-kuittauksen-Ohjaaja-1:lle,-kun-kaikki-arviot-on-annettu)
 
 * Kun jokaisen arvioija on antanut arvosanan, järjestelmä lähettää sähköpostin [Ohjaaja 1:lle](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja)
 * Ohjaaja 1 saa sähköpostin ja kirjautuessaan järjestelmään, näkee opinnäytetyön arvosanat sekä niiden keskiarvon.
