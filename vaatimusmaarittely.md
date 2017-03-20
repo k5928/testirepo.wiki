@@ -56,7 +56,7 @@ Evil Mind | Haluaa häiritä arviointiprosessin tekoa.
 * [Olli Opettaja (Ohjaja 1)](https://github.com/k5928/testirepo/wiki/1.2.7-Olli-Opettaja) 
 * [Ville Vihavainen (Ohjaaja 2)](https://github.com/k5928/testirepo/wiki/1.2.5-Ville-Vihavainen) 
 * [Elli Evil (EvilMind)](https://github.com/k5928/testirepo/wiki/1.2.6-Elli-Evil) 
-* [Matti Opiskelija (Opiskelija 2)](https://github.com/k5928/testirepo/wiki/1.2.1-Tiina-Turner)  
+* [Tiina Turner (Opiskelija 2)](https://github.com/k5928/testirepo/wiki/1.2.1-Tiina-Turner)  
 
 
 
