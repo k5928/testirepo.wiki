@@ -16,7 +16,7 @@ Pyritään testaamaan, että järjestelmä lähettää kaikille arvioitsijoille 
 
 Minkä pohjalta testi on suunniteltu?
 
-* [FR01](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [FR001](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * Järjestelmä kutsuu sähköpostilla arvioitsijoita tekemään arvion
 
 ### Alkutilanne (Pre-state): 
