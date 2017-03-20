@@ -20,14 +20,15 @@ Kun jokainen arvioijaksi määritelty henkilö on antanut opinnäytetyölle arvo
 
 * Ohjaaja 1:n roolissa haluan nähdä arvioiden suulliset kommentit, arvosanan sekä kaikkien arvosanojen keskiarvon.
 * Ohjaaja 1 haluaa myös pystyä tulostamaan arvosanat ja arvostelut
-
-
+* Ohjaaja 1 haluaa, että muistutus tulee myös tietyn ajan kuluttua, vaikka kaikkia arvioita ei ole annettu.
+* Ohjaaja 1 tulee myös nähdä järjestelmästä tilanteen, ketkä arvion on antanut ja ketkä ei.
+* Ohjaaja 1 tulee voida lähettää linkki uudelleen järjestelmästä arvioitsijalle.
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Ilmoitus lähtee kun jokainen arvosana on annettu
-* Arvosanat on tulostettavissa
+* Arvosanat ja suulliset arviot on tulostettavissa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
