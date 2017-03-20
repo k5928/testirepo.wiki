@@ -16,6 +16,7 @@ Pyritään testaamaan, että järjestelmä lähettää kaikille arvioitsijoille 
 
 Minkä pohjalta testi on suunniteltu?
 
+* [Use Case](https://github.com/k5928/testirepo/wiki/USE-CASE-1:-Opinn%C3%A4ytety%C3%B6n-siirt%C3%A4minen-arviointivaiheeseen)
 * [FR001](https://github.com/k5928/testirepo/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * Järjestelmä kutsuu sähköpostilla arvioitsijoita tekemään arvion
 
