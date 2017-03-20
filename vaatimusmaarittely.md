@@ -100,10 +100,10 @@ Opiskelija jättää opinnäytetyön arviointityökaluun arvioitavaksi. Arvioint
 
 FR-Code | Toiminnallinen vaatimus
 --- | ---
-FR001 | Järjestelmä lähettää jokaiselle arvioitsijalle uniikin linkin arvioinnin tekemistä varten 
-FR002 |  Ainoastaan ohjaaja 1 näkee muiden tekemät arvioinnit
-FR003 |  Ohjaaja 1 näkee muiden tekemät arviot vasta kun on tehnyt oman arvionsa
-FR004 |  Järjestelmä muodostaa keskiarvioisen arvosanan tehtyjen arvioiden perusteella
+FR001 | Järjestelmän tulee generoida uniikki linkki arviointia varten 
+FR002 |  Järjestelmään tulee voida määritellä oikeudet, kenellä on oikeus lukea toisten arvioita
+FR003 |  Oikeuden omaavat pääsevät lukemaan toisten arviot vasta kun on tehnyt oman arvion.
+FR004 |  Järjestelmän tulee muodostaa keskiarvoarvosana tehtyjen arvioiden perusteella
 FR005 |  Arviota tulee voida antaa myös vapaamuotoisena tekstinä
 FR006 |  Arviointia tulee voida tehdä samalla kun lukee opinnäytetyötä
 FR007 |  Arvio tulee voida tallettaa ja palata myöhemmin jatkamaan arviontia
