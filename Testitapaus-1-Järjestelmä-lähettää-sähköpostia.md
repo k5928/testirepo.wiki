@@ -16,7 +16,7 @@ Pyritään testaamaan, että järjestelmä lähettää kaikille arvioitsijoille 
 
 Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+* Järjestelmä kutsuu sähköpostilla arvioitsijoita tekemään arvion
 
 ### Alkutilanne (Pre-state): 
 
