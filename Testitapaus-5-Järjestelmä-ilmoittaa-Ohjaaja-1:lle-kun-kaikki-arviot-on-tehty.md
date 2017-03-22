@@ -10,7 +10,7 @@
 
 ### Testitapauksen kuvaus
 
-Testataan, että järjestelmä luo uniikin linkin, jonka avulla henkilöt pääsevät antamaan arvion opinnäytetyölle ilman rekisteröintiä.
+Testataan, että järjestelmä lähettää kuittauksen Ohjaaja 1:lle, että kaikki arviot on annettu.
 
 ### Lähde testille
 
