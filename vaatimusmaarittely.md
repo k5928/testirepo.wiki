@@ -182,8 +182,8 @@ Palvelun mockup-prototyyppi on luotu FluidUI-työkalulla, missä näytetään p�
 | :-: | :-: |
 | TCID0001 | [Testi 1: Järjestelmä lähettää sähköpostia](https://github.com/k5928/testirepo/wiki/Testitapaus-1-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-s%C3%A4hk%C3%B6postia) 
 | TCID0002 | [Testi 2: Järjestelmä ilmoittaa, mikäli arvioinnit viivästyvät](https://github.com/k5928/testirepo/wiki/Testitapaus-2-J%C3%A4rjestelm%C3%A4-l%C3%A4hett%C3%A4%C3%A4-muistutuksen-Ohjaaja-1:lle,-mik%C3%A4li-arvioinnit-viiv%C3%A4styv%C3%A4t)
-| TCID0003 | [Testi 3: Järjestelmä muodostaa uniikin linkin]()
-| TCID0004 | [Testi 4: Linkistä ei voi päätellä toista työtä]()
+| TCID0003 | [Testi 3: Järjestelmä muodostaa uniikin linkin](https://github.com/k5928/testirepo/wiki/Testitapaus-3-J%C3%A4rjestelm%C3%A4-muodostaa-uniikin-linkin)
+| TCID0004 | [Testi 4: Linkistä ei voi päätellä toista työtä](https://github.com/k5928/testirepo/wiki/Testitapaus-4-Linkist%C3%A4-ei-voi-p%C3%A4%C3%A4tell%C3%A4-toista-ty%C3%B6t%C3%A4)
 | TCID0005 | [Testi 5: Järjestelmä ilmoittaa Ohjaaja 1:lle kun kaikki arviot on tehty]()
 
 
