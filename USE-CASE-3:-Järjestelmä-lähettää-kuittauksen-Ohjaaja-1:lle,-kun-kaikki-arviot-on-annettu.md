@@ -1,6 +1,6 @@
 Ohjaaja 1 merkitsee opinnäytetyön työn valmiiksi jolloin järjestelmä generoi viestit ja lähettää ohjeet jokaiselle arvioinnin tekijälle arviointia varten. Kun jokainen arvioija on tehnyt arvostelunsa, lähettää järjestelmä kuittauksen Ohjaaja 1:lle, että kaikki ovat tehneet arvostelunsa.
 
-![](https://github.com/k5928/testirepo/blob/master/arvostelukuittaus.jpg?raw=true)
+![](https://github.com/k5928/testirepo/blob/master/usecase3_1.jpg?raw=true)
 
 
 ## Laatija.
