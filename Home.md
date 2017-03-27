@@ -5,5 +5,5 @@
 ### Tiedot
 
 * Github: K5928, Slack: K5928
-* Versionumero 0.0.1
+* Versionumero 0.1.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
